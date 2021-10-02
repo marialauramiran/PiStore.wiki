@@ -1,9 +1,9 @@
-*1- Descrição: Usuário criar/alterar cadastro na plataforma
-   Classificação: RF (Requisito Funcional)
-   Dependências:
-   Esforço: Alto
-   Relevância: Alta
-   Risco: Alto
+1- * Descrição: Usuário criar/alterar cadastro na plataforma
+*    Classificação: RF (Requisito Funcional)
+*    Dependências:
+*    Esforço: Alto
+*    Relevância: Alta
+*    Risco: Alto
 
 2- Descrição: Usuário procurar produtos 
    Classificação: RF (Requisito Funcional)
