@@ -1,4 +1,5 @@
-1- * Descrição: Usuário criar/alterar cadastro na plataforma
+1- 
+* Descrição: Usuário criar/alterar cadastro na plataforma
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
