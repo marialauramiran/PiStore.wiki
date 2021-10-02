@@ -22,7 +22,7 @@
 *    Relevância: Alta
 *    Risco: Alto
 
-**Requisito 04 **
+**Requisito 04**
 *    Descrição: Usuário anunciar um produto
 *    Classificação: RF (Requisito Funcional)
 *    Dependências: 1
@@ -30,7 +30,7 @@
 *    Relevância: Alta
 *    Risco: Alto
 
-**Requisito 05 **
+**Requisito 05**
 *    Descrição: Marketing engajar os anúncios dos usuários πStore++
 *    Classificação: RF (Requisito Funcional)
 *    Dependências: 4
@@ -38,7 +38,7 @@
 *    Relevância: Alta
 *    Risco: Médio
 
-**Requisito 06 **
+**Requisito 06**
 *    Descrição: Usuário solicitar suporte no chat da plataforma 
 *    Classificação: RF (Requisito Funcional)
 *    Dependências: 1
@@ -46,7 +46,7 @@
 *    Relevância: Alta
 *    Risco: Alto
 
-**Requisito 07 **
+**Requisito 07**
 *    Descrição: Usuário verificar saldo de jogos vendidos
 *    Classificação: RF (Requisito Funcional)
 *    Dependências: 1, 4
@@ -54,7 +54,7 @@
 *    Relevância: Baixo
 *    Risco: Baixo
 
-**Requisito 08 **
+**Requisito 08**
 *    Descrição: Usuário retirar saldo disponível
 *    Classificação: RF (Requisito Funcional)
 *    Dependências: 1, 4, 7
