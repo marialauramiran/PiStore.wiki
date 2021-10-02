@@ -1,11 +1,3 @@
-• Número do requisito
-• Descrição
-• Classificação (RF: Requisito Funcional; RNF: Requisito Não Funcional)
-• Dependências (Números de outros requisitos, os quais o requisito é dependente)
-• Esforço (Para desenvolver: Alto; Médio; Baixo)
-• Relevância (Para o negócio: Alta; Média; Baixa)
-• Risco (Para o projeto: Alto; Médio; Baixo)
-
 1- Descrição: Usuário criar/alterar cadastro na plataforma
    Classificação: RF (Requisito Funcional)
    Dependências:
