@@ -1,4 +1,4 @@
-Requisito 01
+**Requisito 01**
 *    Descrição: Usuário criar/alterar cadastro na plataforma
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
@@ -6,70 +6,75 @@ Requisito 01
 *    Relevância: Alta
 *    Risco: Alto
 
-Requisito 02
-   Descrição: Usuário procurar produtos 
-   Classificação: RF (Requisito Funcional)
-   Dependências: 1
-   Esforço: Alto
-   Relevância: Alta
-   Risco: Alto
+**Requisito 02**
+*    Descrição: Usuário procurar produtos 
+*    Classificação: RF (Requisito Funcional)
+*    Dependências: 1
+*    Esforço: Alto
+*    Relevância: Alta
+*    Risco: Alto
 
-Requisito 03
- Descrição: Usuário comprar produtos 
-   Classificação: RF (Requisito Funcional)
-   Dependências: 1, 2
-   Esforço: Alto
-   Relevância: Alta
-   Risco: Alto
+**Requisito 03**
+*    Descrição: Usuário comprar produtos 
+*    Classificação: RF (Requisito Funcional)
+*    Dependências: 1, 2
+*    Esforço: Alto
+*    Relevância: Alta
+*    Risco: Alto
 
-Requisito 04 Descrição: Usuário anunciar um produto
-   Classificação: RF (Requisito Funcional)
-   Dependências: 1
-   Esforço: Alto
-   Relevância: Alta
-   Risco: Alto
+**Requisito 04 **
+*    Descrição: Usuário anunciar um produto
+*    Classificação: RF (Requisito Funcional)
+*    Dependências: 1
+*    Esforço: Alto
+*    Relevância: Alta
+*    Risco: Alto
 
-Requisito 05 Descrição: Marketing engajar os anúncios dos usuários πStore++
-   Classificação: RF (Requisito Funcional)
-   Dependências: 4
-   Esforço: Médio
-   Relevância: Alta
-   Risco: Médio
+**Requisito 05 **
+*    Descrição: Marketing engajar os anúncios dos usuários πStore++
+*    Classificação: RF (Requisito Funcional)
+*    Dependências: 4
+*    Esforço: Médio
+*    Relevância: Alta
+*    Risco: Médio
 
-Requisito 06 Descrição: Usuário solicitar suporte no chat da plataforma 
-   Classificação: RF (Requisito Funcional)
-   Dependências: 1
-   Esforço: Médio
-   Relevância: Alta
-   Risco: Alto
+**Requisito 06 **
+*    Descrição: Usuário solicitar suporte no chat da plataforma 
+*    Classificação: RF (Requisito Funcional)
+*    Dependências: 1
+*    Esforço: Médio
+*    Relevância: Alta
+*    Risco: Alto
 
-Requisito 07 Descrição: Usuário verificar saldo de jogos vendidos
-   Classificação: RF (Requisito Funcional)
-   Dependências: 1, 4
-   Esforço: Baixo
-   Relevância: Baixo
-   Risco: Baixo
+**Requisito 07 **
+*    Descrição: Usuário verificar saldo de jogos vendidos
+*    Classificação: RF (Requisito Funcional)
+*    Dependências: 1, 4
+*    Esforço: Baixo
+*    Relevância: Baixo
+*    Risco: Baixo
 
-Requisito 08 Descrição: Usuário retirar saldo disponível
-   Classificação: RF (Requisito Funcional)
-   Dependências: 1, 4, 7
-   Esforço: Alto
-   Relevância: Alta
-   Risco: Alto
+**Requisito 08 **
+*    Descrição: Usuário retirar saldo disponível
+*    Classificação: RF (Requisito Funcional)
+*    Dependências: 1, 4, 7
+*    Esforço: Alto
+*    Relevância: Alta
+*    Risco: Alto
 
-Requisito 09
-Descrição: Usuário adicionar método de pagamento
-   Classificação: RF (Requisito Funcional)
-   Dependências: 1
-   Esforço: Alto
-   Relevância: Alta
-   Risco: Alto
+**Requisito 09**
+*    Descrição: Usuário adicionar método de pagamento
+*    Classificação: RF (Requisito Funcional)
+*    Dependências: 1
+*    Esforço: Alto
+*    Relevância: Alta
+*    Risco: Alto
 
-Requisito 10
- Descrição: Marketing cadastrar promoções e cupons
-   Classificação: RF (Requisito Funcional)
-   Dependências: 
-   Esforço: Baixo
-   Relevância: Média
-   Risco: Baixo
+**Requisito 10**
+*    Descrição: Marketing cadastrar promoções e cupons
+*    Classificação: RF (Requisito Funcional)
+*    Dependências: 
+*    Esforço: Baixo
+*    Relevância: Média
+*    Risco: Baixo
 
