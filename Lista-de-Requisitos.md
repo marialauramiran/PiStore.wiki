@@ -1,68 +1,72 @@
-1- 
-* Descrição: Usuário criar/alterar cadastro na plataforma
+Requisito 01
+*    Descrição: Usuário criar/alterar cadastro na plataforma
 *    Classificação: RF (Requisito Funcional)
 *    Dependências:
 *    Esforço: Alto
 *    Relevância: Alta
 *    Risco: Alto
 
-2- Descrição: Usuário procurar produtos 
+Requisito 02
+   Descrição: Usuário procurar produtos 
    Classificação: RF (Requisito Funcional)
    Dependências: 1
    Esforço: Alto
    Relevância: Alta
    Risco: Alto
 
-3- Descrição: Usuário comprar produtos 
+Requisito 03
+ Descrição: Usuário comprar produtos 
    Classificação: RF (Requisito Funcional)
    Dependências: 1, 2
    Esforço: Alto
    Relevância: Alta
    Risco: Alto
 
-4- Descrição: Usuário anunciar um produto
+Requisito 04 Descrição: Usuário anunciar um produto
    Classificação: RF (Requisito Funcional)
    Dependências: 1
    Esforço: Alto
    Relevância: Alta
    Risco: Alto
 
-5- Descrição: Marketing engajar os anúncios dos usuários πStore++
+Requisito 05 Descrição: Marketing engajar os anúncios dos usuários πStore++
    Classificação: RF (Requisito Funcional)
    Dependências: 4
    Esforço: Médio
    Relevância: Alta
    Risco: Médio
 
-6- Descrição: Usuário solicitar suporte no chat da plataforma 
+Requisito 06 Descrição: Usuário solicitar suporte no chat da plataforma 
    Classificação: RF (Requisito Funcional)
    Dependências: 1
    Esforço: Médio
    Relevância: Alta
    Risco: Alto
 
-7- Descrição: Usuário verificar saldo de jogos vendidos
+Requisito 07 Descrição: Usuário verificar saldo de jogos vendidos
    Classificação: RF (Requisito Funcional)
    Dependências: 1, 4
    Esforço: Baixo
    Relevância: Baixo
    Risco: Baixo
 
-8- Descrição: Usuário retirar saldo disponível
+Requisito 08 Descrição: Usuário retirar saldo disponível
    Classificação: RF (Requisito Funcional)
    Dependências: 1, 4, 7
    Esforço: Alto
    Relevância: Alta
    Risco: Alto
 
-9-Descrição: Usuário adicionar método de pagamento
+Requisito 09
+Descrição: Usuário adicionar método de pagamento
    Classificação: RF (Requisito Funcional)
    Dependências: 1
    Esforço: Alto
    Relevância: Alta
    Risco: Alto
 
-10- Descrição: Marketing cadastrar promoções e cupons
+Requisito 10
+ Descrição: Marketing cadastrar promoções e cupons
    Classificação: RF (Requisito Funcional)
    Dependências: 
    Esforço: Baixo
