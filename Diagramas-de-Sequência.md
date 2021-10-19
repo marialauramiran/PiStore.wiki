@@ -1,4 +1,4 @@
-####Caso de uso: Realizar reembolso
+#### Caso de uso: Realizar reembolso
 
 ### Fluxo Principal
 1. Cliente vai para página na qual pode visualizar seus jogos comprados.
